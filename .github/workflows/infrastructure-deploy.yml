@@ -29,6 +29,7 @@ jobs:
 
     env:
       TF_VAR_frontend_bucket_name: ${{ vars.FRONTEND_BUCKET_NAME }}
+      TF_VAR_alb_origin_domain_name: ${{ vars.ALB_ORIGIN_DOMAIN_NAME }}
 
     steps:
       - name: Checkout repository
