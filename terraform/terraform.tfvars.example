@@ -1,0 +1,5 @@
+# AWS deployment region
+aws_region = "us-east-1"
+
+# Globally unique S3 frontend bucket name
+frontend_bucket_name = "replace-with-a-globally-unique-bucket-name"
